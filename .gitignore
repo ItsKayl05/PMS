@@ -1,0 +1,38 @@
+# Laravel Backend
+laravel-backend/vendor/
+laravel-backend/.env
+laravel-backend/.env.local
+laravel-backend/.env.*.local
+laravel-backend/storage/
+laravel-backend/bootstrap/cache/
+laravel-backend/node_modules/
+laravel-backend/npm-debug.log
+laravel-backend/*.lock
+laravel-backend/.DS_Store
+
+# Quasar Frontend
+quasar-frontend/node_modules/
+quasar-frontend/dist/
+quasar-frontend/.env.local
+quasar-frontend/.env.*.local
+quasar-frontend/npm-debug.log
+quasar-frontend/yarn-error.log
+quasar-frontend/.DS_Store
+quasar-frontend/.vscode/
+quasar-frontend/.idea/
+quasar-frontend/*.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+.editorconfig

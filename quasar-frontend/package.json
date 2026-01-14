@@ -1,0 +1,25 @@
+{
+  "name": "pms-quasar-frontend",
+  "version": "1.0.0",
+  "description": "Project Management System - Quasar Frontend",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "3.3.4",
+    "vue-router": "4.2.4",
+    "quasar": "2.9.3",
+    "axios": "1.4.0",
+    "@quasar/extras": "2.9.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "vite": "^4.4.9",
+    "sass": "^1.66.1",
+    "sass-loader": "^13.3.2"
+  }
+}
